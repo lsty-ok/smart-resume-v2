@@ -1,7 +1,0 @@
-# jalankan backend (terminal 1)
-cd C:\DevProjects\React.js\Kasir-App\kasir-app\kasir-app-backend
-json-server --watch db.json --port 3004
-
-# jalankan frontend (terminal 2)
-cd C:\DevProjects\React.js\Kasir-App\kasir-app
-npm run dev
